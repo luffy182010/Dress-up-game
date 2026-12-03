@@ -1,7 +1,7 @@
 const grid = document.getElementById("itemsGrid");
 
-const clothes = document.getElementById("clothes");
 const shoes = document.getElementById("shoes");
+const clothes = document.getElementById("clothes");
 const eyes = document.getElementById("eyes");
 const hair = document.getElementById("hair");
 
@@ -9,8 +9,8 @@ const hair = document.getElementById("hair");
 const folders = {
     shoes: "shoes",
     clothes: "Clothes",
-    hair: "hair/back",
-    eyes: "eyes"
+    eyes: "eyes",
+    hair: "hair/back"
 };
 
 // download items
@@ -40,12 +40,12 @@ function loadItems(category) {
                     clothes.src = `Img/Clothes/${image}`;
                     break;
 
+                    case "eyes":
+                    eyes.src = `Img/eyes/${image}`;
+                    break;
+                    
                 case "hair":
                     hair.src = `Img/hair/back/${image}`;
-                    break;
-
-                case "eyes":
-                    eyes.src = `Img/eyes/${image}`;
                     break;
 
                 
